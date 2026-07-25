@@ -3,90 +3,135 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Priya Sharma | Mehndi Artist</title>
-<meta name="description" content="Priya Sharma - Professional Mehndi (Henna) Artist. Bridal, party, and festival henna designs.">
+<title>Shruti Goti | Mehndi Artist</title>
+<meta name="description" content="Shruti Goti - Professional Mehndi (Henna) Artist. Bridal, party, and festival henna designs.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;900&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;900&family=Poppins:wght@300;400;500;600&family=Great+Vibes&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<header class="site-header" id="top">
+<div class="page-loader" id="pageLoader" aria-hidden="true">
+  <svg class="loader-motif" viewBox="0 0 100 100" width="70" height="70">
+    <circle cx="50" cy="50" r="40" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="6 10"/>
+    <circle cx="50" cy="50" r="26" fill="none" stroke="currentColor" stroke-width="1.5"/>
+  </svg>
+</div>
+
+<header class="site-header" id="siteHeader">
   <nav class="navbar">
-    <a href="#top" class="logo">Henna<span>&nbsp;by Priya</span></a>
+    <a href="#top" class="logo">Henna<span>&nbsp;by Shruti</span></a>
     <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
     <ul class="nav-links" id="navLinks">
-      <li><a href="#gallery">Gallery</a></li>
-      <li><a href="#videos">Videos</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#contact">Contact</a></li>
+      <li><a href="#top" class="nav-link" data-section="top">Home</a></li>
+      <li><a href="#gallery" class="nav-link" data-section="gallery">Gallery</a></li>
+      <li><a href="#videos" class="nav-link" data-section="videos">Videos</a></li>
+      <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+      <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
     </ul>
   </nav>
 </header>
 
-<section class="hero" id="home">
+<section class="hero" id="top">
   <div class="hero-pattern"></div>
+  <svg class="hero-motif hero-motif-left" viewBox="0 0 200 200" width="180" height="180" aria-hidden="true">
+    <g fill="none" stroke="currentColor" stroke-width="1">
+      <circle cx="100" cy="100" r="90"/>
+      <circle cx="100" cy="100" r="70"/>
+      <path d="M100 10 C 130 60, 130 140, 100 190 C 70 140, 70 60, 100 10 Z"/>
+      <path d="M10 100 C 60 70, 140 70, 190 100 C 140 130, 60 130, 10 100 Z"/>
+    </g>
+  </svg>
+  <svg class="hero-motif hero-motif-right" viewBox="0 0 200 200" width="220" height="220" aria-hidden="true">
+    <g fill="none" stroke="currentColor" stroke-width="1">
+      <circle cx="100" cy="100" r="90"/>
+      <circle cx="100" cy="100" r="60"/>
+      <circle cx="100" cy="100" r="30"/>
+    </g>
+  </svg>
   <div class="hero-content">
-    <p class="hero-eyebrow">Traditional &amp; Bridal Mehndi Artistry</p>
-    <h1 class="hero-title">Priya Sharma</h1>
-    <p class="hero-tagline">Adorning your special moments, one intricate stroke at a time.</p>
-    <a href="#contact" class="btn btn-primary">Book a Session</a>
+    <p class="hero-eyebrow reveal-item">Traditional &amp; Bridal Mehndi Artistry</p>
+    <h1 class="hero-title reveal-item">Shruti Goti</h1>
+    <p class="hero-tagline reveal-item">Adorning your special moments, one intricate stroke at a time.</p>
+    <a href="#contact" class="btn btn-primary reveal-item">Book a Session</a>
   </div>
+  <a href="#gallery" class="scroll-indicator" aria-label="Scroll to gallery">
+    <span></span>
+  </a>
 </section>
+
+<div class="marquee">
+  <div class="marquee-track">
+    <span>✦ Bridal Mehndi</span><span>✦ Festival Designs</span><span>✦ Party Mehndi</span>
+    <span>✦ 100% Natural Henna</span><span>✦ Custom Consultations</span>
+    <span>✦ Bridal Mehndi</span><span>✦ Festival Designs</span><span>✦ Party Mehndi</span>
+    <span>✦ 100% Natural Henna</span><span>✦ Custom Consultations</span>
+  </div>
+</div>
 
 <section class="gallery" id="gallery">
   <div class="container">
-    <h2 class="section-title">Gallery</h2>
-    <p class="section-subtitle">A glimpse into recent bridal, festive, and party designs</p>
+    <h2 class="section-title reveal">Gallery</h2>
+    <p class="section-subtitle reveal">A glimpse into recent bridal, festive, and party designs</p>
     <div class="gallery-grid">
-      <figure class="gallery-item">
+      <figure class="gallery-item reveal" data-caption="Bridal Full Hand">
         <img src="https://placehold.co/600x600/6d1b2b/f4e9d8?text=Bridal+Mehndi" alt="Bridal mehndi design on hands" loading="lazy">
         <figcaption>Bridal Full Hand</figcaption>
+        <span class="zoom-hint">&#128269;</span>
       </figure>
-      <figure class="gallery-item">
+      <figure class="gallery-item reveal" data-caption="Arabic Style">
         <img src="https://placehold.co/600x800/8a2c3b/f4e9d8?text=Arabic+Style" alt="Arabic style mehndi design" loading="lazy">
         <figcaption>Arabic Style</figcaption>
+        <span class="zoom-hint">&#128269;</span>
       </figure>
-      <figure class="gallery-item">
+      <figure class="gallery-item reveal" data-caption="Feet Design">
         <img src="https://placehold.co/600x600/6d1b2b/e8c874?text=Feet+Design" alt="Mehndi feet design" loading="lazy">
         <figcaption>Feet Design</figcaption>
+        <span class="zoom-hint">&#128269;</span>
       </figure>
-      <figure class="gallery-item">
+      <figure class="gallery-item reveal" data-caption="Festival Special">
         <img src="https://placehold.co/600x750/8a2c3b/f4e9d8?text=Festival+Mehndi" alt="Festival mehndi design" loading="lazy">
         <figcaption>Festival Special</figcaption>
+        <span class="zoom-hint">&#128269;</span>
       </figure>
-      <figure class="gallery-item">
+      <figure class="gallery-item reveal" data-caption="Party Design">
         <img src="https://placehold.co/600x600/6d1b2b/e8c874?text=Party+Mehndi" alt="Party mehndi design" loading="lazy">
         <figcaption>Party Design</figcaption>
+        <span class="zoom-hint">&#128269;</span>
       </figure>
-      <figure class="gallery-item">
+      <figure class="gallery-item reveal" data-caption="Minimal &amp; Elegant">
         <img src="https://placehold.co/600x700/8a2c3b/f4e9d8?text=Minimal+Mehndi" alt="Minimal mehndi design" loading="lazy">
         <figcaption>Minimal &amp; Elegant</figcaption>
+        <span class="zoom-hint">&#128269;</span>
       </figure>
     </div>
   </div>
 </section>
 
+<div class="section-divider" aria-hidden="true">
+  <svg viewBox="0 0 1200 60" preserveAspectRatio="none"><path d="M0,30 C 300,60 900,0 1200,30 L1200,60 L0,60 Z"></path></svg>
+</div>
+
 <section class="videos" id="videos">
   <div class="container">
-    <h2 class="section-title">Videos</h2>
-    <p class="section-subtitle">Watch design process tutorials and client showcases</p>
+    <h2 class="section-title reveal">Videos</h2>
+    <p class="section-subtitle reveal">Watch design process tutorials and client showcases</p>
     <div class="video-grid">
-      <div class="video-item">
+      <div class="video-item reveal">
         <div class="video-wrapper">
           <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Bridal Mehndi Process" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
         </div>
         <h3>Bridal Mehndi Process</h3>
       </div>
-      <div class="video-item">
+      <div class="video-item reveal">
         <div class="video-wrapper">
           <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Quick Party Design Tutorial" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
         </div>
         <h3>Quick Party Design Tutorial</h3>
       </div>
-      <div class="video-item">
+      <div class="video-item reveal">
         <div class="video-wrapper">
           <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Client Showcase" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
         </div>
@@ -98,53 +143,69 @@
 
 <section class="about" id="about">
   <div class="container about-grid">
-    <div class="about-image">
-      <img src="https://placehold.co/500x600/6d1b2b/f4e9d8?text=Priya+Sharma" alt="Portrait of Priya Sharma, mehndi artist" loading="lazy">
+    <div class="about-image reveal reveal-left">
+      <img src="https://placehold.co/500x600/6d1b2b/f4e9d8?text=Shruti+Goti" alt="Portrait of Shruti Goti, mehndi artist" loading="lazy">
+      <span class="signature">Shruti Goti</span>
     </div>
-    <div class="about-text">
+    <div class="about-text reveal reveal-right">
       <h2 class="section-title left">About Me</h2>
-      <p>Hello! I'm Priya, a professional mehndi artist with over 8 years of experience creating intricate henna designs for weddings, festivals, and celebrations of all kinds.</p>
+      <p>Hello! I'm Shruti, a professional mehndi artist with over 8 years of experience creating intricate henna designs for weddings, festivals, and celebrations of all kinds.</p>
       <p>My passion lies in blending traditional Indian motifs with contemporary aesthetics, ensuring every design is as unique as the person wearing it. I use 100% natural, skin-friendly henna paste, hand-cut cones, and take pride in creating designs that leave a beautiful, long-lasting stain.</p>
       <p>Whether you're a bride preparing for your big day, planning a festive celebration, or simply want to treat yourself, I'd love to be part of your story.</p>
       <ul class="about-highlights">
-        <li>8+ Years of Experience</li>
-        <li>100% Natural Henna</li>
-        <li>Bridal &amp; Party Specialist</li>
-        <li>Custom Design Consultations</li>
+        <li><span class="highlight-num" data-count="8">0</span><span class="highlight-label">Years Experience</span></li>
+        <li><span class="highlight-num" data-count="100">0</span><span class="highlight-label">% Natural Henna</span></li>
+        <li><span class="highlight-num" data-count="500">0</span><span class="highlight-label">Happy Clients</span></li>
+        <li><span class="highlight-num" data-count="24">0</span><span class="highlight-label">Hour Stain Setting</span></li>
       </ul>
     </div>
   </div>
 </section>
 
 <section class="contact" id="contact">
+  <svg class="hero-motif hero-motif-right contact-motif" viewBox="0 0 200 200" width="220" height="220" aria-hidden="true">
+    <g fill="none" stroke="currentColor" stroke-width="1">
+      <circle cx="100" cy="100" r="90"/>
+      <circle cx="100" cy="100" r="60"/>
+    </g>
+  </svg>
   <div class="container">
-    <h2 class="section-title">Get In Touch</h2>
-    <p class="section-subtitle">Ready to book your appointment? Reach out through any of these channels</p>
+    <h2 class="section-title reveal">Get In Touch</h2>
+    <p class="section-subtitle reveal">Ready to book your appointment? Reach out through any of these channels</p>
     <div class="contact-grid">
-      <a class="contact-card" href="tel:+11234567890">
+      <a class="contact-card reveal" href="tel:+11234567890">
         <span class="contact-icon">&#128222;</span>
         <span class="contact-label">Phone</span>
         <span class="contact-value">+1 (123) 456-7890</span>
       </a>
-      <a class="contact-card" href="mailto:hello@hennabypriya.example">
+      <a class="contact-card reveal" href="mailto:hello@hennabyshruti.example">
         <span class="contact-icon">&#9993;</span>
         <span class="contact-label">Email</span>
-        <span class="contact-value">hello@hennabypriya.example</span>
+        <span class="contact-value">hello@hennabyshruti.example</span>
       </a>
-      <a class="contact-card" href="https://instagram.com/hennabypriya" target="_blank" rel="noopener">
+      <a class="contact-card reveal" href="https://instagram.com/hennabyshruti" target="_blank" rel="noopener">
         <span class="contact-icon">&#128247;</span>
         <span class="contact-label">Instagram</span>
-        <span class="contact-value">@hennabypriya</span>
+        <span class="contact-value">@hennabyshruti</span>
       </a>
     </div>
   </div>
 </section>
 
 <footer class="site-footer">
-  <p>&copy; <span id="year"></span> Henna by Priya. All rights reserved.</p>
+  <p class="footer-signature">Henna by Shruti</p>
+  <p>&copy; <span id="year"></span> Henna by Shruti. All rights reserved.</p>
 </footer>
 
 <button id="backToTop" class="back-to-top" aria-label="Back to top">&#8593;</button>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+  <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous image">&#10094;</button>
+  <img class="lightbox-img" id="lightboxImg" src="" alt="">
+  <p class="lightbox-caption" id="lightboxCaption"></p>
+  <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next image">&#10095;</button>
+</div>
 
 <script src="script.js"></script>
 </body>
